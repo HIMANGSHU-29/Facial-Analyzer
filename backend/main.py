@@ -24,7 +24,10 @@ app.add_middleware(
 
 # Paths setup
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STORAGE_DIR = os.path.join(BASE_DIR, "storage")
+if os.getenv("VERCEL") == "1" or os.getenv("NOW_BUILDER") == "1":
+    STORAGE_DIR = "/tmp/storage"
+else:
+    STORAGE_DIR = os.path.join(BASE_DIR, "storage")
 SESSIONS_DIR = os.path.join(STORAGE_DIR, "sessions")
 
 # Ensure storage directories exist
