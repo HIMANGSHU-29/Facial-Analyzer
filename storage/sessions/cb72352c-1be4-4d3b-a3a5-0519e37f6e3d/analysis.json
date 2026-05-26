@@ -1,0 +1,31 @@
+{
+    "session_id": "cb72352c-1be4-4d3b-a3a5-0519e37f6e3d",
+    "image_url": "http://localhost:8000/storage/sessions/cb72352c-1be4-4d3b-a3a5-0519e37f6e3d/original.jpg",
+    "face_shape": "Oval",
+    "age_range": "18-22",
+    "symmetry": 89.7,
+    "scores": {
+        "jawline": 8.3,
+        "eye_alignment": 8.8,
+        "nose_proportion": 8.6,
+        "lip_shape": 8.3,
+        "brow_shape": 8.4,
+        "facial_harmony": 8.5,
+        "skin_clarity": 7.2,
+        "overall": 8.4
+    },
+    "insights": {
+        "strengths": [
+            "Strong, defined jawline structure",
+            "Well-aligned, balanced eyes",
+            "Exceptional facial harmony"
+        ],
+        "improvements": [
+            "Address minor skin congestion or uneven texture",
+            "Enhance jawline definition with grooming or exercises"
+        ],
+        "hairstyle": "Most hairstyles suit you. Try a textured crop or side-swept style",
+        "skincare": "Add a Vitamin C serum to your morning routine",
+        "grooming": "Minimal grooming needed \u2014 maintain current routine"
+    }
+}
